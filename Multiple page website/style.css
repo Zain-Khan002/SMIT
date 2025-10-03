@@ -193,17 +193,15 @@ nav img {
   font-size: 30px;
 }
 /* ------contact us page ------- */
-.contact h1 {
-  font-size: 30px;
+/* .contact {
   text-align: center;
-  
-}
-
-.location{
+  font-size: 36px;
+} */
+.location {
   width: 80%;
   margin: auto;
   padding: 80px 0;
 }
-iframe{
-  width: 100%;
+iframe {
+  width: 100%;  
 }
